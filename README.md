@@ -1,6 +1,7 @@
-# EAD delivery demo
+# Website Delivery Starter
 
-Class 3: Git, GitHub and artifact delivery. Class 4: Docker image delivery.
+## About the Project
+This is my website project. I created it for learning and testing.
 
 ## Local use
 Requires Python 3.11 or newer and Git. No pip install is needed.
